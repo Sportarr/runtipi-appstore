@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "sportarr",
-      "image": "sportarr/sportarr:4.1.7.1117",
+      "image": "sportarr/sportarr:4.1.17.1127",
       "isMain": true,
       "internalPort": 1867,
       "environment": [

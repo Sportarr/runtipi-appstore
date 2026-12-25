@@ -22,6 +22,10 @@ Sportarr then appears in your app store list, ready to install.
 | --- | ----------- |
 | [Sportarr](https://github.com/Sportarr/Sportarr) | Sports PVR for Usenet and BitTorrent. Track leagues, grab events, record live IPTV, and organize your sports library for Plex, Jellyfin, and Emby. |
 
+## Updates
+
+This store follows the Sportarr releases by itself. A job looks for a new release every six hours and updates the app once the new image is on Docker Hub. The job fails when the image is still missing two days after a release, so that the fault shows on the Actions page.
+
 ## Links
 
 - [Website](https://sportarr.net)

@@ -5,8 +5,8 @@
   "dynamic_config": true,
   "port": 1867,
   "id": "sportarr",
-  "tipi_version": 4,
-  "version": "4.1.17.1127",
+  "tipi_version": 5,
+  "version": "4.1.18.1128",
   "categories": [
     "media",
     "utilities"
@@ -21,6 +21,6 @@
     "amd64"
   ],
   "created_at": 1785813569169,
-  "updated_at": 1798063774106,
+  "updated_at": 1798235444701,
   "min_tipi_version": "4.5.0"
 }
